@@ -28,13 +28,13 @@ It is created as a practice project to improve skills in front-end development, 
 ---
 
 ## 📁 Project Structure
-Naruto-Jigsaw-Puzzle/
-│
-├── index.html # Main HTML file
-├── style.css # Game styling
-├── index.js # Puzzle logic
-├── Pictures/ # Puzzle images
-└── README.md # Project documentation
+Naruto-Jigsaw-Puzzle/<br>
+│<br>
+├── index.html # Main HTML file<br>
+├── style.css # Game styling<br>
+├── index.js # Puzzle logic<br>
+├── Pictures/ # Puzzle images<br>
+└── README.md # Project documentation<br>
 
 ---
 
