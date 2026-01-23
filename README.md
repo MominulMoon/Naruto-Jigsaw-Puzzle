@@ -12,13 +12,6 @@ It is created as a practice project to improve skills in front-end development, 
 
 ---
 
-## 🚀 Live Demo
-
-👉 _Not deployed yet_  
-(You can deploy it easily using **GitHub Pages**.)
-
----
-
 ## 🛠️ Technologies Used
 
 - **HTML5** – Structure of the game  
